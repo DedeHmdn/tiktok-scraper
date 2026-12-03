@@ -1,0 +1,16 @@
+{
+  "name": "tiktok-scraper",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TikTok search and video detail CLI using TikTok's native Android signing code",
+  "main": "tiktok.js",
+  "bin": {
+    "tiktok-scraper": "tiktok.js"
+  },
+  "scripts": {
+    "start": "node tiktok.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
